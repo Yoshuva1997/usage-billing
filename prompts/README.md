@@ -1,0 +1,17 @@
+# Prompt log
+
+Tool: Claude Code (Claude Opus). Prompts are word for word and in order.
+My email address is masked because this repository is public. Nothing else is changed.
+
+## 1
+
+Attached: `PHP_Senior_Developer_Mini_Task_V1.1.pdf` (the assignment brief).
+Pasted: the invitation email from Mallow Technologies, not repeated here.
+
+> Please create the project and give me it's should not like AI creation please implement properly and give me
+
+## 2
+
+> https://github.com/Yoshuva1997
+>
+> access the [my Gmail address] chrome page create everything
