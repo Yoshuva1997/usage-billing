@@ -47,3 +47,15 @@ Attached: a screenshot of the "AI use" section of the README.
 ## 9
 
 > give all the content here so that I can able to speak
+
+## 10
+
+Attached, in two messages with no text: screenshots of Postman errors when calling the local API.
+
+## 11
+
+> I have to show all the merchent id and key so that screenwise I can able to explain other thing I will attached the scrrenshot
+
+## 12
+
+> give me full content with simple english so that I can easily explain
