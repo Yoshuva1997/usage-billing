@@ -29,3 +29,9 @@ Attached: a screenshot of `bash: php: command not found`.
 ## 5
 
 > Created, push it
+
+## 6
+
+Attached: a screenshot of the "AI use" section of the README.
+
+> remove this

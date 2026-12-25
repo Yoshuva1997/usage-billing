@@ -134,7 +134,3 @@ overage   = max(0, used − allowance) × rate            (nearest paisa)
 - Days are UTC and the only currency is INR.
 
 Not included: cancellation, taxes, payments, refunds, merchant sign-up and API key rotation.
-
-## AI use
-
-Built with Claude Code. The prompts are in [`prompts/`](prompts/README.md).
