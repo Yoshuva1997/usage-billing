@@ -15,7 +15,14 @@ php artisan schedule:work  # third terminal, optional
 
 `setup` is for a fresh copy. To start again, run `php artisan migrate:fresh --seed`.
 
-Open http://localhost:8000 and load merchant `1` with the key `acme-demo-key`.
+Open http://localhost:8000 and load one of the demo merchants:
+
+| ID | Merchant | API key | Shows |
+| --- | --- | --- | --- |
+| 1 | Acme Corp | `acme-demo-key` | Mixed plans, a mid-month upgrade, two churn risks |
+| 2 | Globex | `globex-demo-key` | Every customer over the allowance |
+| 3 | Sunrise Telecom | `sunrise-demo-key` | Three of four customers are churn risks |
+| 4 | Fresh Start Foods | `fresh-demo-key` | New merchant with little data |
 
 For MySQL or MariaDB, set the `DB_*` values in `.env` before `composer run setup`. For Redis, set `CACHE_STORE=redis` and `QUEUE_CONNECTION=redis`. Tests: `php artisan test`.
 

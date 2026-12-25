@@ -15,3 +15,9 @@ Pasted: the invitation email from Mallow Technologies, not repeated here.
 > https://github.com/Yoshuva1997
 >
 > access the [my Gmail address] chrome page create everything
+
+## 3
+
+Attached: a screenshot of `bash: php: command not found`.
+
+> please check this and as well how the data is store give me that too and also give me 4 merchent to check
