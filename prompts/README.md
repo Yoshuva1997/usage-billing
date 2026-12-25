@@ -35,3 +35,7 @@ Attached: a screenshot of `bash: php: command not found`.
 Attached: a screenshot of the "AI use" section of the README.
 
 > remove this
+
+## 7
+
+> .I want create the video Please help me to do give me content
