@@ -39,3 +39,7 @@ Attached: a screenshot of the "AI use" section of the README.
 ## 7
 
 > .I want create the video Please help me to do give me content
+
+## 8
+
+> give me full script and everything with simple english so that I able to record
